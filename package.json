@@ -2,6 +2,7 @@
   "name": "advancing-construction-analytics-workshop",
   "type": "module",
   "private": true,
+  "license": "Apache-2.0",
   "scripts": {
     "build": "slidev build",
     "dev": "slidev",
